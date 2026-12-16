@@ -10,7 +10,7 @@ scott@scottbell.name | [github.com/scottbell](https://github.com/scottbell) | [l
 
 ## Professional Summary
 
-Senior Software Engineer with over 20 years of experience designing and building mission-critical systems for NASA, aerospace, and industrial leaders like Baker Hughes, Dow, and Sierra Space. Experience in distributed systems, real-time simulation, and applied AI/ML. Key open-source contributor to ROS, Open MCT, and other foundational technologies. Based in Geneva, Switzerland and working remotely since 2023.
+Senior Software Engineer with over 20 years of experience designing and building mission-critical systems for NASA, aerospace, and industrial leaders like Baker Hughes, Dow, and Sierra Space. Experience in distributed systems, real-time simulation, and applied AI/ML. Key open-source contributor to ROS, Open MCT, and other foundational technologies. Based in Geneva, Switzerland
 
 ---
 
